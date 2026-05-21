@@ -1,0 +1,11 @@
+{
+  "model_kind": "gru",
+  "vocab_size": 67,
+  "num_classes": 12,
+  "max_len": 30,
+  "embed_dim": 64,
+  "rnn_units": 30,
+  "training_samples": 6000,
+  "data_csv": "data/Dataset[XLSX_Total].csv",
+  "format": "xlsx"
+}

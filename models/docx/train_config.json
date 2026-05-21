@@ -1,0 +1,11 @@
+{
+  "model_kind": "lstm",
+  "vocab_size": 242,
+  "num_classes": 15,
+  "max_len": 30,
+  "embed_dim": 64,
+  "rnn_units": 30,
+  "training_samples": 7500,
+  "data_csv": "data/Dataset[DOCX_Total].csv",
+  "format": "docx"
+}
